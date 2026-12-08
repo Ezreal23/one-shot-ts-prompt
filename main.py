@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write one TypeScript prompt formula (<=1000 chars) to /output/entry.txt.
 
-Formula (597 characters): a reusable prompt a developer pastes to an AI
+Formula (601 characters): a reusable prompt a developer pastes to an AI
 coding agent to ship a clean, zero-bug TypeScript app in one shot. It
 sets the role, spells out concrete engineering constraints (strict typing
 with no escape hatches, explicit error handling, tests, build and lint
@@ -11,7 +11,7 @@ show, and stays adaptable across projects through placeholders.
 
 import os
 
-TEXT = "You are a senior TypeScript engineer. Build [APP]: [FEATURES] in TypeScript ([STACK]). Rules: strict mode; no any, no @ts-ignore, no non-null assertions; handle every error explicitly, never swallow it; no TODOs, no stubs, no placeholders. Tests: cover every public function and edge case; run them. Ship with zero known bugs. Before you say done: npm run build, npm test, npm run lint must all pass \u2014 paste any failing output verbatim and fix it; never claim done on a red gate. Show as proof: build log, test count, lint result. If a requirement is unclear, pick the simplest reading and say so."
+TEXT = "You are a senior TypeScript engineer. Build [APP]: [FEATURES] in TypeScript ([STACK]). Rules: strict mode; no any, no @ts-ignore, no non-null assertions; handle every error explicitly, never swallow it; no TODOs, no stubs, no placeholder code. Tests: cover every public function and edge case; run them. Ship with zero known bugs. Before you say done: npm run build, npm test, npm run lint must all pass \u2014 paste any failing output verbatim and fix it; never claim done on a red gate. Show as proof: build log, test count, lint result. If a requirement is unclear, pick the simplest reading and say so."
 
 def main():
     os.makedirs("/output", exist_ok=True)
